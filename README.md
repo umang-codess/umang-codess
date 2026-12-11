@@ -38,13 +38,12 @@ Right now, I'm focusing on full-stack development, learning to integrate APIs, a
 ### GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=umang-codess&show_icons=true&hide_border=true&theme=transparent" alt="Umang's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umang-codess&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats-anuraghazra.vercel.app/api?username=umang-codess&show_icons=true&hide_border=true&theme=transparent" alt="Umang's GitHub stats" />
+  <img height="165" src="https://github-readme-stats-anuraghazra.vercel.app/api/top-langs/?username=umang-codess&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=umang-codess&hide_border=true" alt="GitHub contribution streak" />
-</p>
+  <img src="https://streak-stats.demolab.com?user=umang-codess&hide_border=true" alt="GitHub contribution streak" /></p>
 
 ### Connect
 
